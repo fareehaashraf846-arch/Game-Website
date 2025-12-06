@@ -1,0 +1,30 @@
+/*header*/
+header{
+    background-color:cornflowerblue;
+    color: bisque;
+}
+.img {
+text-align: center;
+}
+header h1{
+ text-align: center;
+ font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+ color: bisque;
+ margin: 0;   
+}
+header ul li{
+    left: 2px;
+    color: antiquewhite;
+
+}
+/*footer*/
+footer{
+    background-color:cornflowerblue;
+    color:bisque;
+
+
+}
+.footer-img{
+    size:50px;
+
+}
